@@ -1,0 +1,20 @@
+date,description,merchant,amount,account
+2025-07-01,Rent for July,ACME Apartments,-1200.00,Checking
+2025-07-02,Grocery purchase,Whole Foods Market,-86.45,Visa
+2025-07-03,UBER TRIP 3,Uber BV,-15.20,Visa
+2025-07-04,Monthly salary,Payroll Corp,3500.00,Checking
+2025-07-05,Coffee,Starbucks,-4.85,Visa
+2025-07-06,Internet bill,Comcast,-70.00,Checking
+2025-07-07,Electric bill,Utility Power,-110.66,Checking
+2025-07-08,Amazon purchase,Amazon,-45.99,Visa
+2025-07-09,Gym membership,Planet Fitness,-29.99,Visa
+2025-07-10,LYFT RIDE,Lyft,-18.75,Visa
+2025-08-01,Rent for August,ACME Apartments,-1200.00,Checking
+2025-08-02,Groceries,Walmart,-64.22,Visa
+2025-08-03,Salary,Payroll Corp,3500.00,Checking
+2025-08-04,Dining,Chipotle,-12.30,Visa
+2025-08-05,Gas station,Shell Oil,-40.01,Visa
+2025-08-06,Phone bill,AT&T,-80.00,Checking
+2025-08-07,Streaming,Netflix,-15.49,Visa
+2025-08-08,Uber Eats,Uber,-26.50,Visa
+2025-08-09,Pharmacy,CVS,-14.20,Visa
